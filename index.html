@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Télécharger Eleclearn Studio</title>
+<meta name="description" content="Eleclearn Studio pour Windows et Mac : dessiner, câbler et simuler ESP32, automates, armoires électriques, pneumatique et hydraulique.">
+<link rel="icon" href="images/icone.png">
+<style>
+:root{--fond:#ece3d4;--carte:#f7f1e6;--trait:#cfc2ac;--encre:#1d2733;--doux:#56606b;--action:#5b3cb0;--action2:#47308c;--vif:#c8e04a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--fond);color:var(--encre);font:17px/1.6 -apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--action)}
+.large{max-width:1080px;margin:0 auto;padding:0 24px}
+header{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+.marque{display:flex;align-items:center;gap:12px;font-weight:700}
+.marque img{width:36px;height:36px}
+#langue{border:1px solid var(--trait);background:none;color:inherit;font:inherit;border-radius:8px;padding:6px 14px;cursor:pointer}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.1;letter-spacing:-.02em;margin:24px 0 16px;max-width:20ch;text-wrap:balance}
+h2{font-size:27px;line-height:1.25;margin:0 0 16px;text-wrap:balance}
+h3{font-size:18px;margin:0 0 6px}
+p{margin:0 0 14px;max-width:66ch}
+.doux{color:var(--doux)}
+section{padding:44px 0;border-top:1px solid var(--trait)}
+section.premier{border:0;padding-top:8px}
+.choix{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:28px 0 18px}
+.choix a{display:block;background:var(--action);color:#fff;text-decoration:none;border-radius:12px;padding:18px 20px}
+.choix a:hover{background:var(--action2)}
+.choix b{display:block;font-size:20px}
+.choix span{font-size:15px;opacity:.9}
+.choix a.lui{box-shadow:0 0 0 4px var(--vif)}
+.mobile{background:var(--vif);border-radius:12px;padding:14px 18px;margin-top:20px}
+:focus-visible{outline:3px solid var(--encre);outline-offset:3px}
+figure{margin:28px 0 0}
+img{max-width:100%;height:auto;display:block}
+figure img{border-radius:12px;border:1px solid var(--trait)}
+figcaption{color:var(--doux);font-size:15px;margin-top:8px}
+.deux{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
+ol,ul{margin:0 0 14px;padding-left:22px}
+li{margin-bottom:8px}
+.essai{background:var(--carte);border:1px solid var(--trait);border-radius:12px;padding:24px}
+footer{border-top:1px solid var(--trait);padding:28px 0 48px;color:var(--doux);font-size:15px}
+html[lang=fr] [data-en],html[lang=en] [data-fr]{display:none!important}
+</style>
+</head>
+<body>
+<div class="large">
+<header>
+  <div class="marque"><img src="images/icone.png" alt="">Eleclearn Studio</div>
+  <button id="langue" type="button"><span data-fr>English</span><span data-en>Français</span></button>
+</header>
+
+<main>
+<section class="premier">
+  <h1><span data-fr>Essayez votre montage avant d’acheter le matériel</span><span data-en>Try your project before you buy the parts</span></h1>
+  <p data-fr>Eleclearn Studio simule vos montages sur l’ordinateur : ESP32 et capteurs, automates, armoires électriques, pneumatique, hydraulique, machines en 3D et application Android.</p>
+  <p data-en>Eleclearn Studio simulates your projects on your computer: ESP32 and sensors, PLCs, electrical cabinets, pneumatics, hydraulics, 3D machines and an Android app.</p>
+
+  <p class="mobile" id="mobile" hidden><span data-fr>Vous êtes sur un téléphone : le logiciel s’installe sur un ordinateur. Gardez cette page et ouvrez-la sur votre PC ou votre Mac.</span><span data-en>You are on a phone: the software runs on a computer. Keep this page and open it on your PC or Mac.</span></p>
+
+  <div class="choix" id="telecharger">
+    <a data-os="windows" href="https://github.com/96java/eleclearn/releases/latest/download/Eleclearn-Studio-windows.exe"><b><span data-fr>Télécharger pour Windows</span><span data-en>Download for Windows</span></b><span data-fr>Windows 10 ou 11, 64 bits. Environ 160 Mo.</span><span data-en>Windows 10 or 11, 64-bit. About 160 MB.</span></a>
+    <a data-os="mac" href="https://github.com/96java/eleclearn/releases/latest/download/Eleclearn-Studio-mac-apple-silicon.dmg"><b><span data-fr>Télécharger pour Mac, puce Apple</span><span data-en>Download for Mac, Apple chip</span></b><span data-fr>M1 et suivants, macOS 15.4 ou plus. Environ 240 Mo.</span><span data-en>M1 and later, macOS 15.4 or later. About 240 MB.</span></a>
+    <a data-os="mac" href="https://github.com/96java/eleclearn/releases/latest/download/Eleclearn-Studio-mac-intel.dmg"><b><span data-fr>Télécharger pour Mac Intel</span><span data-en>Download for Intel Mac</span></b><span data-fr>macOS 15.4 ou plus. Environ 200 Mo.</span><span data-en>macOS 15.4 or later. About 200 MB.</span></a>
+  </div>
+  <p class="doux" data-fr>Quel Mac avez-vous ? Menu Pomme, puis « À propos de ce Mac » : la ligne « Puce » ou « Processeur » le dit.</p>
+  <p class="doux" data-en>Which Mac do you have? Apple menu, then “About This Mac”: the “Chip” or “Processor” line tells you.</p>
+
+  <figure>
+    <img src="images/station.jpg" width="1600" height="900" alt="">
+    <figcaption data-fr>Une station de relèvement simulée : la pompe 1 est bouchée, le téléphone prévient.</figcaption>
+    <figcaption data-en>A simulated sewage pumping station: pump 1 is clogged and the phone raises the alert.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2><span data-fr>Premier lancement : un avertissement est normal</span><span data-en>First launch: a warning is normal</span></h2>
+  <p data-fr>Le logiciel n’est pas encore signé auprès de Microsoft et d’Apple. Votre ordinateur demande donc une confirmation, une seule fois. Téléchargez-le seulement depuis cette page.</p>
+  <p data-en>The software is not yet signed with Microsoft and Apple, so your computer asks you to confirm, once. Only download it from this page.</p>
+  <div class="deux">
+    <div>
+      <h3>Windows</h3>
+      <ol data-fr><li>Ouvrez le fichier téléchargé.</li><li>Si « Windows a protégé votre ordinateur » s’affiche, cliquez sur « Informations complémentaires ».</li><li>Cliquez sur « Exécuter quand même », puis suivez l’installation.</li></ol>
+      <ol data-en><li>Open the downloaded file.</li><li>If “Windows protected your PC” appears, click “More info”.</li><li>Click “Run anyway”, then follow the installer.</li></ol>
+    </div>
+    <div>
+      <h3>Mac</h3>
+      <ol data-fr><li>Ouvrez le fichier et glissez Eleclearn Studio dans « Applications ».</li><li>Ouvrez-le. macOS refuse : cliquez sur « Terminé », pas sur « Placer dans la corbeille ».</li><li>Dans Réglages Système, « Confidentialité et sécurité », cliquez sur « Ouvrir quand même ».</li></ol>
+      <ol data-en><li>Open the file and drag Eleclearn Studio to “Applications”.</li><li>Open it. macOS refuses: click “Done”, not “Move to Trash”.</li><li>In System Settings, “Privacy &amp; Security”, click “Open Anyway”.</li></ol>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2><span data-fr>Pour commencer</span><span data-en>Getting started</span></h2>
+  <div class="deux">
+    <div>
+      <p data-fr>À l’accueil, choisissez « Les exemples livrés » : près de cinquante montages sont prêts. Ouvrez-en un, puis appuyez sur le triangle pour le mettre en marche.</p>
+      <p data-en>On the welcome page, choose the built-in examples: almost fifty projects are ready. Open one, then press the triangle to run it.</p>
+      <p data-fr>Les réalisations expliquées sont sur la chaîne <a href="https://www.youtube.com/@nfutech8452/videos">NFUtech</a>. Une question ? Posez-la sous la vidéo.</p>
+      <p data-en>Projects are explained on the <a href="https://www.youtube.com/@nfutech8452/videos">NFUtech</a> channel, in French. Any question? Ask it under the video.</p>
+    </div>
+    <figure style="margin:0"><img src="images/exemples.jpg" width="1100" height="746" alt="" loading="lazy"><figcaption><span data-fr>La galerie des exemples.</span><span data-en>The example gallery.</span></figcaption></figure>
+  </div>
+</section>
+
+<section>
+  <div class="essai">
+    <h2><span data-fr>Version d’essai gratuite</span><span data-en>Free trial version</span></h2>
+    <p data-fr>Toutes les fonctions sont ouvertes pendant l’essai. Plus tard, deux d’entre elles deviendront payantes : installer votre application sur un téléphone Android, et utiliser l’automate S7-1200 dans plus de deux projets. Le reste, y compris toute la simulation, restera gratuit.</p>
+    <p data-en>Every feature is open during the trial. Later, two of them will become paid: installing your app on an Android phone, and using the S7-1200 PLC in more than two projects. Everything else, including all simulation, will stay free.</p>
+    <p data-fr><strong>Une simulation ne remplace pas les règles de sécurité.</strong> Avant de câbler du 120 V, du 230 V ou une vraie machine, faites vérifier le montage par une personne qualifiée.</p>
+    <p data-en><strong>A simulation does not replace safety rules.</strong> Before wiring 120 V, 230 V or a real machine, have the circuit checked by a qualified person.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p data-fr>S7-1200 et TIA Portal sont des marques de Siemens, CP1E d’Omron, SMVector de Lenze, Android de Google. Eleclearn Studio est indépendant de ces entreprises.</p>
+  <p data-en>S7-1200 and TIA Portal are trademarks of Siemens, CP1E of Omron, SMVector of Lenze, Android of Google. Eleclearn Studio is independent of these companies.</p>
+  <p><a href="https://github.com/96java/eleclearn/releases"><span data-fr>Toutes les versions et leurs empreintes de contrôle</span><span data-en>All versions and their checksums</span></a></p>
+</footer>
+</div>
+<script>
+const racine=document.documentElement;
+const textes={fr:"Télécharger Eleclearn Studio",en:"Download Eleclearn Studio"};
+const legendes={"images/station.jpg":{fr:"Vue 3D d’une station de relèvement avec le téléphone qui affiche « Pompe 1 en panne »",en:"3D view of a pumping station, with the phone showing a pump 1 failure"},"images/exemples.jpg":{fr:"Galerie des exemples d’Eleclearn Studio",en:"Eleclearn Studio example gallery"}};
+function parler(l){racine.lang=l;document.title=textes[l];
+  document.querySelectorAll("img[src]").forEach(i=>{const t=legendes[i.getAttribute("src")];if(t)i.alt=t[l]})}
+parler((navigator.language||"fr").startsWith("fr")?"fr":"en");
+document.getElementById("langue").onclick=()=>parler(racine.lang==="fr"?"en":"fr");
+if(/Android|iPhone|iPad/.test(navigator.userAgent))document.getElementById("mobile").hidden=false;
+const os=/Android|iPhone|iPad/.test(navigator.userAgent)?"":/Windows/.test(navigator.userAgent)?"windows":/Macintosh/.test(navigator.userAgent)?"mac":"";
+document.querySelectorAll("[data-os]").forEach(a=>{if(a.dataset.os===os)a.classList.add("lui")});
+</script>
+</body>
+</html>
