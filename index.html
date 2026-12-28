@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Télécharger Eleclearn Studio</title>
-<meta name="description" content="Eleclearn Studio pour Windows et Mac : dessiner, câbler et simuler ESP32, automates, armoires électriques, pneumatique et hydraulique.">
+<meta name="description" content="Eleclearn Studio pour Windows, Mac et Android : dessiner, câbler et simuler ESP32, automates, armoires électriques, pneumatique et hydraulique.">
 <link rel="icon" href="images/icone.png">
 <style>
 :root{--fond:#ece3d4;--carte:#f7f1e6;--trait:#cfc2ac;--encre:#1d2733;--doux:#56606b;--action:#5b3cb0;--action2:#47308c;--vif:#c8e04a}
@@ -24,12 +24,12 @@ p{margin:0 0 14px;max-width:66ch}
 .doux{color:var(--doux)}
 section{padding:44px 0;border-top:1px solid var(--trait)}
 section.premier{border:0;padding-top:8px}
-.choix{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:28px 0 18px}
+.choix{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:28px 0 18px}
 .choix a{display:block;background:var(--action);color:#fff;text-decoration:none;border-radius:12px;padding:18px 20px}
 .choix a:hover{background:var(--action2)}
 .choix b{display:block;font-size:20px}
 .choix span{font-size:15px;opacity:.9}
-.choix a.lui{box-shadow:0 0 0 4px var(--vif)}
+.choix a.lui{order:-1;box-shadow:0 0 0 4px var(--vif)}
 .gratuit{font-size:19px;border-left:5px solid var(--vif);padding-left:14px;margin-top:22px}
 .mobile{background:var(--vif);border-radius:12px;padding:14px 18px;margin-top:20px}
 :focus-visible{outline:3px solid var(--encre);outline-offset:3px}
@@ -55,23 +55,24 @@ html[lang=fr] [data-en],html[lang=en] [data-fr]{display:none!important}
 <main>
 <section class="premier">
   <h1><span data-fr>Essayez votre montage avant d’acheter le matériel</span><span data-en>Try your project before you buy the parts</span></h1>
-  <p data-fr>Eleclearn Studio simule vos montages sur l’ordinateur : ESP32 et capteurs, automates, armoires électriques, pneumatique, hydraulique, machines en 3D et application Android.</p>
-  <p data-en>Eleclearn Studio simulates your projects on your computer: ESP32 and sensors, PLCs, electrical cabinets, pneumatics, hydraulics, 3D machines and an Android app.</p>
+  <p data-fr>Eleclearn Studio simule vos montages : ESP32 et capteurs, automates, armoires électriques, pneumatique, hydraulique et machines en 3D. Sur l’ordinateur, et maintenant sur un téléphone Android.</p>
+  <p data-en>Eleclearn Studio simulates your projects: ESP32 and sensors, PLCs, electrical cabinets, pneumatics, hydraulics and 3D machines. On your computer, and now on an Android phone.</p>
 
   <p class="gratuit"><span data-fr><strong>Eleclearn Studio est actuellement gratuit.</strong></span><span data-en><strong>Eleclearn Studio is currently free.</strong></span></p>
 
-  <p class="mobile" id="mobile" hidden><span data-fr>Vous êtes sur un téléphone : le logiciel s’installe sur un ordinateur. Gardez cette page et ouvrez-la sur votre PC ou votre Mac.</span><span data-en>You are on a phone: the software runs on a computer. Keep this page and open it on your PC or Mac.</span></p>
+  <p class="mobile" id="mobile" hidden><span data-fr>Le logiciel n’existe pas pour iPhone ni iPad. Gardez cette page et ouvrez-la sur votre PC, votre Mac ou un appareil Android.</span><span data-en>There is no iPhone or iPad version. Keep this page and open it on your PC, your Mac or an Android device.</span></p>
 
   <div class="choix" id="telecharger">
     <a data-os="windows" href="https://github.com/96java/eleclearn/releases/latest/download/Eleclearn-Studio-windows.exe"><b><span data-fr>Télécharger pour Windows</span><span data-en>Download for Windows</span></b><span data-fr>Windows 10 ou 11, 64 bits. Environ 160 Mo.</span><span data-en>Windows 10 or 11, 64-bit. About 160 MB.</span></a>
     <a data-os="mac" href="https://github.com/96java/eleclearn/releases/latest/download/Eleclearn-Studio-mac-apple-silicon.dmg"><b><span data-fr>Télécharger pour Mac, puce Apple</span><span data-en>Download for Mac, Apple chip</span></b><span data-fr>M1 et suivants, macOS 15.4 ou plus. Environ 240 Mo.</span><span data-en>M1 and later, macOS 15.4 or later. About 240 MB.</span></a>
     <a data-os="mac" href="https://github.com/96java/eleclearn/releases/latest/download/Eleclearn-Studio-mac-intel.dmg"><b><span data-fr>Télécharger pour Mac Intel</span><span data-en>Download for Intel Mac</span></b><span data-fr>macOS 15.4 ou plus. Environ 200 Mo.</span><span data-en>macOS 15.4 or later. About 200 MB.</span></a>
+    <a data-os="android" href="https://github.com/96java/eleclearn/releases/latest/download/Eleclearn-Studio-android.apk"><b><span data-fr>Télécharger pour Android</span><span data-en>Download for Android</span></b><span data-fr>Téléphone ou tablette, Android 9 ou plus. Environ 42 Mo.</span><span data-en>Phone or tablet, Android 9 or later. About 42 MB.</span></a>
   </div>
   <p class="doux" data-fr>Quel Mac avez-vous ? Menu Pomme, puis « À propos de ce Mac » : la ligne « Puce » ou « Processeur » le dit.</p>
   <p class="doux" data-en>Which Mac do you have? Apple menu, then “About This Mac”: the “Chip” or “Processor” line tells you.</p>
 
   <figure>
-    <img src="images/station.jpg" width="1600" height="900" alt="">
+    <img src="images/station.jpg" data-image="station" width="1600" height="900" alt="">
     <figcaption data-fr>Une station de relèvement simulée : la pompe 1 est bouchée, le téléphone prévient.</figcaption>
     <figcaption data-en>A simulated sewage pumping station: pump 1 is clogged and the phone raises the alert.</figcaption>
   </figure>
@@ -79,8 +80,8 @@ html[lang=fr] [data-en],html[lang=en] [data-fr]{display:none!important}
 
 <section>
   <h2><span data-fr>Premier lancement : un avertissement est normal</span><span data-en>First launch: a warning is normal</span></h2>
-  <p data-fr>Le logiciel n’est pas encore signé auprès de Microsoft et d’Apple. Votre ordinateur demande donc une confirmation, une seule fois. Téléchargez-le seulement depuis cette page.</p>
-  <p data-en>The software is not yet signed with Microsoft and Apple, so your computer asks you to confirm, once. Only download it from this page.</p>
+  <p data-fr>Le logiciel n’est pas encore enregistré auprès de Microsoft, d’Apple et de Google. Votre appareil demande donc une confirmation. Téléchargez-le seulement depuis cette page.</p>
+  <p data-en>The software is not yet registered with Microsoft, Apple and Google, so your device asks you to confirm. Only download it from this page.</p>
   <div class="deux">
     <div>
       <h3>Windows</h3>
@@ -92,19 +93,35 @@ html[lang=fr] [data-en],html[lang=en] [data-fr]{display:none!important}
       <ol data-fr><li>Ouvrez le fichier et glissez Eleclearn Studio dans « Applications ».</li><li>Ouvrez-le. macOS refuse : cliquez sur « Terminé », pas sur « Placer dans la corbeille ».</li><li>Dans Réglages Système, « Confidentialité et sécurité », cliquez sur « Ouvrir quand même ».</li></ol>
       <ol data-en><li>Open the file and drag Eleclearn Studio to “Applications”.</li><li>Open it. macOS refuses: click “Done”, not “Move to Trash”.</li><li>In System Settings, “Privacy &amp; Security”, click “Open Anyway”.</li></ol>
     </div>
+    <div>
+      <h3>Android</h3>
+      <ol data-fr><li>Ouvrez le fichier téléchargé.</li><li>Android demande d’autoriser votre navigateur : touchez « Paramètres », puis « Autoriser cette source ».</li><li>Revenez en arrière et touchez « Installer ». Si Google propose d’analyser l’application, acceptez.</li></ol>
+      <ol data-en><li>Open the downloaded file.</li><li>Android asks you to allow your browser: tap “Settings”, then “Allow from this source”.</li><li>Go back and tap “Install”. If Google offers to scan the app, accept.</li></ol>
+      <p class="doux" data-fr>Sur un Samsung, le « Bloqueur automatique » peut refuser l’installation. Il est dans Paramètres, « Sécurité et confidentialité ». Coupez-le le temps d’installer, puis remettez-le.</p>
+      <p class="doux" data-en>On a Samsung, “Auto Blocker” may refuse the installation. It is in Settings, “Security and privacy”. Turn it off while you install, then turn it back on.</p>
+    </div>
   </div>
+</section>
+
+<section>
+  <h2><span data-fr>Sur le téléphone : tout au doigt</span><span data-en>On the phone: all by touch</span></h2>
+  <p data-fr>Posez les composants, câblez, programmez l’automate ou l’ESP32, mesurez et simulez. Vos projets passent du téléphone à l’ordinateur, et l’inverse. L’application ne demande aucune autorisation et marche sans Internet.</p>
+  <p data-en>Place the parts, wire them, program the PLC or the ESP32, measure and simulate. Your projects move from the phone to the computer and back. The app asks for no permission and works without Internet.</p>
+  <p class="doux" data-fr>Restent sur l’ordinateur : la vue 3D, la fabrication d’une application Android, l’envoi du programme dans une vraie carte et l’export vers TIA Portal.</p>
+  <p class="doux" data-en>Still on the computer only: the 3D view, building an Android app, sending the program to a real board and the TIA Portal export.</p>
+  <figure><img src="images/android.jpg" data-image="android" width="1600" height="645" alt="" loading="lazy"><figcaption><span data-fr>Sur le téléphone : une touche de l’application allume la LED verte.</span><span data-en>On the phone: one tap in the app turns the green LED on.</span></figcaption></figure>
 </section>
 
 <section>
   <h2><span data-fr>Pour commencer</span><span data-en>Getting started</span></h2>
   <div class="deux">
     <div>
-      <p data-fr>À l’accueil, choisissez « Les exemples livrés » : près de cinquante montages sont prêts. Ouvrez-en un, puis appuyez sur le triangle pour le mettre en marche.</p>
-      <p data-en>On the welcome page, choose the built-in examples: almost fifty projects are ready. Open one, then press the triangle to run it.</p>
+      <p data-fr>Sur l’ordinateur, à l’accueil, choisissez « Les exemples livrés » : près de cinquante montages sont prêts. Ouvrez-en un, puis appuyez sur le triangle pour le mettre en marche.</p>
+      <p data-en>On the computer, from the welcome page, choose the built-in examples: almost fifty projects are ready. Open one, then press the triangle to run it.</p>
       <p data-fr>Les réalisations expliquées sont sur la chaîne <a href="https://www.youtube.com/@nfutech8452/videos">NFUtech</a>. Une question ? Posez-la sous la vidéo.</p>
       <p data-en>Projects are explained on the <a href="https://www.youtube.com/@nfutech8452/videos">NFUtech</a> channel, in French. Any question? Ask it under the video.</p>
     </div>
-    <figure style="margin:0"><img src="images/exemples.jpg" width="1100" height="746" alt="" loading="lazy"><figcaption><span data-fr>La galerie des exemples.</span><span data-en>The example gallery.</span></figcaption></figure>
+    <figure style="margin:0"><img src="images/exemples.jpg" data-image="exemples" width="1100" height="746" alt="" loading="lazy"><figcaption><span data-fr>La galerie des exemples.</span><span data-en>The example gallery.</span></figcaption></figure>
   </div>
 </section>
 
@@ -126,13 +143,15 @@ html[lang=fr] [data-en],html[lang=en] [data-fr]{display:none!important}
 <script>
 const racine=document.documentElement;
 const textes={fr:"Télécharger Eleclearn Studio",en:"Download Eleclearn Studio"};
-const legendes={"images/station.jpg":{fr:"Vue 3D d’une station de relèvement avec le téléphone qui affiche « Pompe 1 en panne »",en:"3D view of a pumping station, with the phone showing a pump 1 failure"},"images/exemples.jpg":{fr:"Galerie des exemples d’Eleclearn Studio",en:"Eleclearn Studio example gallery"}};
+const legendes={station:{fr:"Vue 3D d’une station de relèvement avec le téléphone qui affiche « Pompe 1 en panne »",en:"3D view of a pumping station, with the phone showing a pump 1 failure"},android:{fr:"Écran d’un téléphone Android : un ESP32, deux LED et leur application",en:"Android phone screen: an ESP32, two LEDs and their app"},exemples:{fr:"Galerie des exemples d’Eleclearn Studio",en:"Eleclearn Studio example gallery"}};
 function parler(l){racine.lang=l;document.title=textes[l];
-  document.querySelectorAll("img[src]").forEach(i=>{const t=legendes[i.getAttribute("src")];if(t)i.alt=t[l]})}
+  // Chaque image montre l'application dans la langue de la page : x.jpg, x-en.jpg.
+  document.querySelectorAll("img[data-image]").forEach(i=>{const n=i.dataset.image;
+    i.src="images/"+n+(l==="fr"?"":"-"+l)+".jpg";i.alt=legendes[n][l]})}
 parler((navigator.language||"fr").startsWith("fr")?"fr":"en");
 document.getElementById("langue").onclick=()=>parler(racine.lang==="fr"?"en":"fr");
-if(/Android|iPhone|iPad/.test(navigator.userAgent))document.getElementById("mobile").hidden=false;
-const os=/Android|iPhone|iPad/.test(navigator.userAgent)?"":/Windows/.test(navigator.userAgent)?"windows":/Macintosh/.test(navigator.userAgent)?"mac":"";
+if(/iPhone|iPad/.test(navigator.userAgent))document.getElementById("mobile").hidden=false;
+const os=/Android/.test(navigator.userAgent)?"android":/iPhone|iPad/.test(navigator.userAgent)?"":/Windows/.test(navigator.userAgent)?"windows":/Macintosh/.test(navigator.userAgent)?"mac":"";
 document.querySelectorAll("[data-os]").forEach(a=>{if(a.dataset.os===os)a.classList.add("lui")});
 </script>
 </body>
