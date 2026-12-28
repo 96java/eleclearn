@@ -30,6 +30,7 @@ section.premier{border:0;padding-top:8px}
 .choix b{display:block;font-size:20px}
 .choix span{font-size:15px;opacity:.9}
 .choix a.lui{box-shadow:0 0 0 4px var(--vif)}
+.gratuit{font-size:19px;border-left:5px solid var(--vif);padding-left:14px;margin-top:22px}
 .mobile{background:var(--vif);border-radius:12px;padding:14px 18px;margin-top:20px}
 :focus-visible{outline:3px solid var(--encre);outline-offset:3px}
 figure{margin:28px 0 0}
@@ -39,7 +40,7 @@ figcaption{color:var(--doux);font-size:15px;margin-top:8px}
 .deux{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
 ol,ul{margin:0 0 14px;padding-left:22px}
 li{margin-bottom:8px}
-.essai{background:var(--carte);border:1px solid var(--trait);border-radius:12px;padding:24px}
+.securite{background:var(--carte);border:1px solid var(--trait);border-radius:12px;padding:24px}
 footer{border-top:1px solid var(--trait);padding:28px 0 48px;color:var(--doux);font-size:15px}
 html[lang=fr] [data-en],html[lang=en] [data-fr]{display:none!important}
 </style>
@@ -56,6 +57,8 @@ html[lang=fr] [data-en],html[lang=en] [data-fr]{display:none!important}
   <h1><span data-fr>Essayez votre montage avant d’acheter le matériel</span><span data-en>Try your project before you buy the parts</span></h1>
   <p data-fr>Eleclearn Studio simule vos montages sur l’ordinateur : ESP32 et capteurs, automates, armoires électriques, pneumatique, hydraulique, machines en 3D et application Android.</p>
   <p data-en>Eleclearn Studio simulates your projects on your computer: ESP32 and sensors, PLCs, electrical cabinets, pneumatics, hydraulics, 3D machines and an Android app.</p>
+
+  <p class="gratuit"><span data-fr><strong>Eleclearn Studio est actuellement gratuit.</strong></span><span data-en><strong>Eleclearn Studio is currently free.</strong></span></p>
 
   <p class="mobile" id="mobile" hidden><span data-fr>Vous êtes sur un téléphone : le logiciel s’installe sur un ordinateur. Gardez cette page et ouvrez-la sur votre PC ou votre Mac.</span><span data-en>You are on a phone: the software runs on a computer. Keep this page and open it on your PC or Mac.</span></p>
 
@@ -106,10 +109,8 @@ html[lang=fr] [data-en],html[lang=en] [data-fr]{display:none!important}
 </section>
 
 <section>
-  <div class="essai">
-    <h2><span data-fr>Version d’essai gratuite</span><span data-en>Free trial version</span></h2>
-    <p data-fr>Toutes les fonctions sont ouvertes pendant l’essai. Plus tard, deux d’entre elles deviendront payantes : installer votre application sur un téléphone Android, et utiliser l’automate S7-1200 dans plus de deux projets. Le reste, y compris toute la simulation, restera gratuit.</p>
-    <p data-en>Every feature is open during the trial. Later, two of them will become paid: installing your app on an Android phone, and using the S7-1200 PLC in more than two projects. Everything else, including all simulation, will stay free.</p>
+  <div class="securite">
+    <h2><span data-fr>Avant de câbler pour de vrai</span><span data-en>Before wiring for real</span></h2>
     <p data-fr><strong>Une simulation ne remplace pas les règles de sécurité.</strong> Avant de câbler du 120 V, du 230 V ou une vraie machine, faites vérifier le montage par une personne qualifiée.</p>
     <p data-en><strong>A simulation does not replace safety rules.</strong> Before wiring 120 V, 230 V or a real machine, have the circuit checked by a qualified person.</p>
   </div>
