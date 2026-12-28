@@ -1,0 +1,35 @@
+{
+ "version": "1.4.0",
+ "nouveautes": {
+  "fr": [
+   "Un grand projet : l'usine d'eau potable, avec ses pannes et son application de surveillance.",
+   "Le S7-1200 lit des mesures et règle la vitesse d'une pompe.",
+   "En anglais, les projets livrés s'ouvrent maintenant en anglais.",
+   "Les mises à jour se proposent toutes seules au lancement."
+  ],
+  "en": [
+   "A large project: the drinking-water plant, with its faults and its monitoring app.",
+   "The S7-1200 reads measurements and controls a pump's speed.",
+   "In English, the included projects now open in English.",
+   "Updates are now offered when the application starts."
+  ]
+ },
+ "fichiers": {
+  "windows": {
+   "taille": 166396540,
+   "sha256": "d4a7ed1be7c86a164c87b5b726b8cda9f0abe5f5e26db50c23afa7669b1ffd09"
+  },
+  "mac-apple-silicon": {
+   "taille": 237230346,
+   "sha256": "45a9e6aae801bc036331039e81b9d078caf9e91b272cd3ee8869cc167e9b89a4"
+  },
+  "mac-intel": {
+   "taille": 207715323,
+   "sha256": "486d6bc874ceb8e4af88e0db497796d5a538eead18e89f89d225ba24beca5cd4"
+  },
+  "android": {
+   "taille": 41609582,
+   "sha256": "49070ad06352e93ffd13c233a8ca12abfa6d16023cc4466e6f079b5846689056"
+  }
+ }
+}
